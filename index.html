@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Kamu 💖</title>
+
+<style>
+body {
+  margin:0;
+  font-family: Arial;
+  text-align:center;
+  background: linear-gradient(135deg,#ffd6e0,#fff);
+  overflow:hidden;
+}
+
+.page {
+  display:none;
+  height:100vh;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  padding:25px;
+}
+
+.active {
+  display:flex;
+}
+
+p {
+  font-size:18px;
+  line-height:1.7;
+  max-width:90%;
+}
+
+button {
+  margin-top:25px;
+  padding:12px 25px;
+  border:none;
+  border-radius:25px;
+  background:#ff6f9f;
+  color:white;
+  font-size:16px;
+}
+
+input {
+  padding:10px;
+  border-radius:10px;
+  border:none;
+  margin-top:15px;
+}
+
+.heart {
+  position:fixed;
+  top:-10px;
+  font-size:20px;
+  animation:fall linear infinite;
+}
+
+@keyframes fall {
+  to { transform: translateY(110vh); }
+}
+</style>
+</head>
+
+<body>
+
+<!-- MUSIC -->
+<audio id="music" loop preload="auto">
+<source src="https://cdn.pixabay.com/audio/2023/03/14/audio_0b7c2fd3d6.mp3" type="audio/mpeg">
+</audio>
+
+<!-- PAGE 1 -->
+<div class="page active">
+<p>Halo apa kabar, sebelum perkenalkan ya saya Alfi 😁😁😁</p>
+<button onclick="start()">Lanjut</button>
+</div>
+
+<div class="page">
+<p>Aku mau kamu luangin waktu 1 menit aja gpp ya......</p>
+<button onclick="next()">Okeyyyy</button>
+</div>
+
+<div class="page">
+<p>Isi dulu ya plis</p>
+<input id="nama" placeholder="Nama kamu">
+<button onclick="next()">Lanjut</button>
+</div>
+
+<div class="page">
+<p>Hi wiiiiii aku tau ini kamu, kamu udh makan belum hari ini? Kabarnya gimana? 😁😅</p>
+<button onclick="next()">Lanjut</button>
+</div>
+
+<div class="page">
+<p>Jangan bingung ya aku bikin ginian, lagi gabut doang kok, sekalian mw kasih liat kamu nih hehehehe 😅😅😅😅😅</p>
+<button onclick="next()">Lanjut</button>
+</div>
+
+<div class="page">
+<p>Aku seneng bisa kenal kamu kok, udah berapa lama ya aku sendiri lupa, dari awal kenal sampai sekarang, kalau dipikir-pikir lucu bngt sih kita 🤣🤣</p>
+<button onclick="next()">Lanjut</button>
+</div>
+
+<div class="page">
+<p>Suka duka kita lewatin bersama, canda tawa juga kita lewatin bersama, topan badai mendung pelangi cerah semua mua nya juga udah ya 😁</p>
+<button onclick="next()">Lanjut</button>
+</div>
+
+<div class="page">
+<p>Kamu bosen ga sama aku? Aku dari dulu selalu marah-marah, selalu bercanda bareng, aku ngeselin juga orangnya tau 😅😅</p>
+<button onclick="next()">Lanjut</button>
+</div>
+
+<div class="page">
+<p>Aku minta maaf ya klo ada bikin ga nyaman, aku ga ada niat gtu kok, cuma ingin berbagi kesenangan dan kebahagiaan aja sama kamu</p>
+<button onclick="next()">Lanjut</button>
+</div>
+
+<div class="page">
+<p>Aku ngeliat setiap perubahan dan perkembangan kamu. Kamu sekarang udh berubah banyak banget ya Dwi. Makin cantik makin pinter, makin ke arah yang positif, aku seneng juga kok negliatnya</p>
+<button onclick="next()">Lanjut</button>
+</div>
+
+<div class="page">
+<p>Aku sekarang cuma mw doain buat kamu kok, semoga kelak kedepannya segala urusan kamu kerjaan keluarga dll di lancarin yaaa.... 🤗🤗</p>
+<button onclick="next()">Lanjut</button>
+</div>
+
+<div class="page">
+<p>Semoga kamu dijauhi dari hal-hal negatif, dijauhi dari cowok-cowok yang rese yaaa, semoga kamu juga bisa jadi pribadi yang lebih baik lagi.....</p>
+<button onclick="next()">Lanjut</button>
+</div>
+
+<div class="page">
+<p>Semoga rejeki kamu juga di lancarin yaaa... Aku disini cuma bisa bantu kamu dan support kamu doang hehe 🤭</p>
+<button onclick="next()">Lanjut</button>
+</div>
+
+<div class="page">
+<p>Kalau ada apa-apa jangan takut atau malu ya bilang ke aku, aku selalu siap buat bantu kamu kok sebisa aku....</p>
+<button onclick="next()">Lanjut</button>
+</div>
+
+<div class="page">
+<p>Aku juga bisa jadi temen cerita dan temen gabut kamu kok.... Aku suka denger kamu cerita, klo kamu cerita aku bawaannya nahan ketawa terus, lucu dan suka dengernya 😂🤣</p>
+<button onclick="next()">Lanjut</button>
+</div>
+
+<div class="page">
+<p>Udah sih gatau lagi mw ngomong apa 🤣🤣🤣 pokoknya sehat-sehat yaaa, keluarga juga semua sehat-sehat rejeki di lancarin (Amin)</p>
+<button onclick="next()">Amin</button>
+</div>
+
+<div class="page">
+<p>Seneng ga kenal sama aku?</p>
+<button onclick="next()">Seneng banget dong</button>
+</div>
+
+<div class="page">
+<p>Jangan bosan-bosan ya kenal aku</p>
+<button onclick="next()">Iya koko</button>
+</div>
+
+<div class="page">
+<p>Jangan cepet-cepet punya cowo yaaa 😭😭</p>
+<button onclick="next()">hemmmmm</button>
+</div>
+
+<div class="page">
+<p id="hasil"></p>
+<p>Terima kasih yaaaaa atas waktunya 🤗🤗🤗🤗🤗🤗🤗</p>
+</div>
+
+<script>
+let pages = document.querySelectorAll(".page");
+let current = 0;
+let started = false;
+
+function start(){
+startMusic();
+next();
+}
+
+function startMusic(){
+if(!started){
+let audio = document.getElementById("music");
+audio.volume = 0.6;
+audio.play().catch(()=>{});
+started = true;
+}
+}
+
+function next(){
+startMusic();
+
+pages[current].classList.remove("active");
+current++;
+pages[current].classList.add("active");
+
+let btn = pages[current].querySelector("button");
+if(btn){
+btn.style.display="none";
+setTimeout(()=>{btn.style.display="inline-block";},8000);
+}
+
+if(current === pages.length-1){
+let nama = document.getElementById("nama").value || "kamu";
+document.getElementById("hasil").innerHTML = "Makasih ya " + nama + " 💖";
+}
+}
+
+setInterval(()=>{
+let love = document.createElement("div");
+love.className="heart";
+love.innerHTML="💖";
+love.style.left=Math.random()*100+"vw";
+love.style.animationDuration=(3+Math.random()*3)+"s";
+document.body.appendChild(love);
+setTimeout(()=>love.remove(),5000);
+},300);
+</script>
+
+</body>
+</html>
